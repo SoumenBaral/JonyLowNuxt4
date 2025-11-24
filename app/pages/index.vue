@@ -17,6 +17,7 @@ import Cart from '~/components/Cart.vue';
 </script>
 
 <template>
+    <Banner/>
     <Cart/> 
    
 </template>

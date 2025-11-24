@@ -17,4 +17,8 @@
         <li v-for="list in groceryList" :key="list.id" class="m-2">{{ list.id+1 }}. {{ list.text }}</li>
     </ol>
 
+    <div>
+        <h2 class="text-center text-2xl text-blue-400 font-bold">7 GUI Example by Vue 3 Practice</h2>
+    </div>
+
 </template>
